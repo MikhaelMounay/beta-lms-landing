@@ -3,6 +3,9 @@ Demo tenant of BetaLMS.
 
 > An instance of Beta LMS
 
+### [Admin Panel 🔗](https://beta-lms-app.beta-lms.com/)
+
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/b343e7c6-974e-48ec-9b41-352fd4fc3d26/deploy-status)](https://app.netlify.com/projects/beta-lms-app/deploys)
 
 <br>
